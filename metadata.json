@@ -1,0 +1,6 @@
+{
+  "name": "逻辑矩阵谜题分析与推理器",
+  "description": "用于分析、推理和可视化逻辑矩阵谜题（爱因斯坦谜题）的互动关卡调试工具，支持步进式求解与线索解锁关系链分析。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
